@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player - Desktop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2 class="brand">Musicify</h2>
+    <ul>
+      <li>Home</li>
+      <li>Browse</li>
+      <li>Library</li>
+      <li>Favorites</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <input type="text" placeholder="Search songs, artists..." />
+      <span class="profile">👤</span>
+    </div>
+
+    <!-- BANNER -->
+    <section class="banner">
+  <div class="banner-content">
+    <h2>Concerts in Next Month</h2>
+    <p>Book tickets for your favorite artists</p>
+    <button>Explore Now</button>
+  </div>
+</section>
+
+
+
+    <!-- RECOMMENDED -->
+    <section class="section">
+      <h3>Recommended for you</h3>
+      <div class="cards">
+        <div class="card">
+          <img src="havana.png" alt="Havana">
+        </div>
+        <div class="card red"><img src="beliver.png" alt="Believer"> </div>
+        <div class="card purple"><img src="image1.png" alt=""></div>
+        <div class="card dark"><img src="image.png" alt=""></div>
+      </div>
+    </section>
+
+    <!-- WEEKLY TOP TRACKS -->
+    <section class="section">
+      <h3>Weekly Top Tracks</h3>
+
+      <div class="tracks">
+        <div class="track">
+          <span>01</span>
+          <div class="track-img"><img src="havana2.png" alt=""></div>
+          <span class="name">Havana</span>
+          <span class="artist">Camila</span>
+          <span class="time">3:45</span>
+        </div>
+
+        <div class="track">
+          <span>02</span>
+          <div class="track-img red"><img src="leanon.png" alt=""></div>
+          <span class="name">Lean On</span>
+          <span class="artist">Major Lazer</span>
+          <span class="time">3:30</span>
+        </div>
+
+        <div class="track">
+          <span>03</span>
+          <div class="track-img purple"><img src="beliver.png" alt=""></div>
+          <span class="name">Believer</span>
+          <span class="artist">Imagine Dragons</span>
+          <span class="time">3:24</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- PLAYER -->
+<footer class="player">
+  <span>🎵 Now Playing: Midnight Drive</span>
+  <div class="controls">
+    <button>⏮</button>
+    <button class="play">▶</button>
+    <button>⏭</button>
+  </div>
+</footer>
+
+</body>
+</html>
